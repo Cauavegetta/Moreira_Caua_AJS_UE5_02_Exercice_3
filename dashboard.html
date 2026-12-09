@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body class="container py-3">
+
+    
+    <nav class="nav border-bottom mb-4 pb-2">
+        <a class="nav-link text-dark fw-bold" href="index.html">boutique</a>
+        <a class="nav-link" href="index.html">accueil</a>
+        <a class="nav-link" href="dashboard.html">dashboard</a>
+        <a class="nav-link" href="livres.html">liste des livres</a>
+    </nav>
+
+
+    <h1>dashboard</h1>
+
+
+    <div class="row mb-4">
+        <div class="col-md-6 mb-3">
+            <div class="card card-body">
+                <h2 class="h5">total des ventes</h2>
+                <p>1500 chf</p>
+            </div>
+        </div>
+
+
+
+        <div class="col-md-6 mb-3">
+            <div class="card card-body">
+                <h2 class="h5">nombre de commandes</h2>
+                <p>25</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <div class="card card-body">
+                <h2 class="h5">ventes par mois</h2>
+                <canvas id="graphique-mois" class="border w-100" height="230"></canvas>
+            </div>
+        </div>
+
+
+        <div class="col-md-6 mb-3">
+            <div class="card card-body">
+                <h2 class="h5">ventes par categorie</h2>
+                <canvas id="graphique-categorie" class="border w-100" height="230"></canvas>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
